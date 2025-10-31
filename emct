@@ -1,0 +1,7 @@
+#!/usr/bin/bash
+
+project=$(git rev-parse --show-toplevel | tr / _)
+
+echo $project
+
+emacsclient -s $project -nw  -c -a ""
